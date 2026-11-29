@@ -3,93 +3,77 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SAM SSC - Study Hub</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f3f6fc;color:#17243a}
-header{background:#101f3c;color:white;padding:22px 18px;border-radius:0 0 22px 22px}
-.logo{font-size:27px;font-weight:800;color:#ffad42}
-header p{font-size:13px;color:#d7e2f4;margin-top:7px}
-.welcome{padding:22px 18px}
-.welcome h2{font-size:23px;margin-bottom:8px}
-.welcome p{color:#66758b;font-size:14px}
-.section{padding:10px 18px 20px}
-.section h3{margin-bottom:14px;font-size:19px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:white;padding:19px 14px;border-radius:15px;box-shadow:0 3px 12px #17243a0c}
-.card b{display:block;margin:9px 0 5px}
+body{font-family:Arial;background:#f3f6fc;color:#17243a}
+header{background:#101f3c;color:white;padding:22px}
+.logo{font-size:27px;font-weight:bold;color:#ffad42}
+header p{font-size:13px;margin-top:7px}
+h2{margin:22px 18px 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 18px}
+.card{background:white;padding:20px 12px;border-radius:14px;text-decoration:none;color:#17243a;box-shadow:0 3px 12px #0001}
+.card b{display:block;margin-top:10px}
 .card small{color:#718096}
-.emoji{font-size:27px}
-.exam{background:#142747;color:white;padding:16px;border-radius:14px;margin-bottom:10px}
-.exam small{color:#d1dced}
-button{border:0;background:#f49a32;color:#17243a;padding:10px 15px;border-radius:8px;font-weight:bold;margin-top:12px}
-footer{text-align:center;padding:25px;color:#718096;font-size:12px}
+.section{padding:10px 18px}
+.item{background:#142747;color:white;padding:15px;margin:10px 0;border-radius:12px;text-decoration:none;display:block}
+button{background:#f49a32;padding:10px;border:0;border-radius:8px}
+footer{text-align:center;padding:25px;color:#718096}
 </style>
 </head>
-  
-<div class="study-box">
-<h3>📚 English Notes</h3>
-
-<iframe
-src="pdfs/English-Notes.pdf"
-width="100%"
-height="550"
-style="border:0;border-radius:12px;">
-</iframe>
-
-<a class="study-link"
-href="pdfs/English-Notes.pdf"
-target="_blank">
-📥 Open / Download PDF
-</a>
-</div>
-
 <body>
-
 <header>
 <div class="logo">SAM SSC 🎯</div>
 <p>YOUR DREAM. YOUR SELECTION.</p>
 </header>
 
-<div class="welcome">
 <h2>Welcome Aspirant! 👋</h2>
-<p>Your preparation starts here. Study smart, achieve more.</p>
-</div>
-
-<div class="section">
-<h3>📚 Study Subjects</h3>
 <div class="grid">
-<div class="card"><span class="emoji">🔢</span><b>Mathematics</b><small>Practice & PYQ</small></div>
-<div class="card"><span class="emoji">📖</span><b>English</b><small>Grammar & Vocabulary</small></div>
-<div class="card"><span class="emoji">🧠</span><b>Reasoning</b><small>Topic-wise practice</small></div>
-<div class="card"><span class="emoji">🌍</span><b>General Studies</b><small>GK & Current Affairs</small></div>
-</div>
+<a class="card" href="#maths">🔢<b>Mathematics</b><small>Classes & PDFs</small></a>
+<a class="card" href="#english">📖<b>English</b><small>Grammar & Vocabulary</small></a>
+<a class="card" href="#reasoning">🧠<b>Reasoning</b><small>Practice</small></a>
+<a class="card" href="#gs">🌍<b>General Studies</b><small>GK & Current Affairs</small></a>
 </div>
 
+<h2>🎯 Target Exams</h2>
 <div class="section">
-<h3>🎯 Target Exams</h3>
-<div class="exam"><b>SSC CGL</b><br><small>Graduate Level Examination</small></div>
-<div class="exam"><b>SSC CHSL</b><br><small>10+2 Level Examination</small></div>
-<div class="exam"><b>SSC MTS</b><br><small>Multi Tasking Staff</small></div>
-<div class="exam"><b>Railway Exams</b><br><small>RRB Preparation</small></div>
+<a class="item" href="#cgl">SSC CGL → Open</a>
+<a class="item" href="#chsl">SSC CHSL → Open</a>
+<a class="item" href="#railway">Railway Exams → Open</a>
 </div>
 
-<div class="section">
-<h3>⚡ Quick Learning</h3>
-<div class="grid">
-<div class="card">📝<b>Daily PYQ</b><small>Previous year questions</small></div>
-<div class="card">📊<b>Mock Tests</b><small>Test your preparation</small></div>
-<div class="card">📚<b>Study Notes</b><small>Revision material</small></div>
-<div class="card">🎬<b>Video Classes</b><small>Learn with lectures</small></div>
+<h2>📚 Study Library</h2>
+<div id="maths" class="section">
+<h3>🔢 Mathematics</h3>
+<a class="item" href="pdfs/Maths-Notes.pdf">Maths PDF</a>
 </div>
+<div id="english" class="section">
+<h3>📖 English</h3>
+<a class="item" href="pdfs/English-Notes.pdf">English PDF</a>
+</div>
+<div id="reasoning" class="section">
+<h3>🧠 Reasoning</h3>
+<a class="item" href="pdfs/Reasoning-Notes.pdf">Reasoning PDF</a>
+</div>
+<div id="gs" class="section">
+<h3>🌍 General Studies</h3>
+<a class="item" href="pdfs/GS-Notes.pdf">GS PDF</a>
 </div>
 
-<footer>
-<b>SAM SSC</b><br>
-Learn • Practice • Succeed ❤️<br>
-Free SSC Preparation Platform
-</footer>
+<div id="cgl" class="section">
+<h3>SSC CGL</h3>
+<a class="item" href="#maths">Study Material</a>
+</div>
+<div id="chsl" class="section">
+<h3>SSC CHSL</h3>
+<a class="item" href="#english">Study Material</a>
+</div>
+<div id="railway" class="section">
+<h3>Railway</h3>
+<a class="item" href="#gs">Study Material</a>
+</div>
 
+<footer>SAM SSC ❤️<br>Learn • Practice • Succeed</footer>
 </body>
 </html>
